@@ -1,6 +1,7 @@
 # [Nến Thơm Khoi'Garden](https://khoigardennenthom.com/) - Những Lợi Ích Vượt Trội Cho Sức Khỏe và Tinh Thần
 Trong cuộc sống hiện đại, âm thanh, ánh sáng và nhiều yếu tố khác đã khiến chúng ta cảm thấy mệt mỏi, căng thẳng. Tuy nhiên, một cách đơn giản để cải thiện tâm trạng và sức khỏe là thắp lên những cây nến thơm Khoi'Garden. Bài viết này sẽ khám phá những lợi ích vượt trội mà nến thơm Khoi'Garden mang lại cho sức khỏe và tinh thần của bạn.
-![Nến Thơm Khoi'Garden](https://khoigardennenthom.com/san-pham/nen-thom-gao-dua/)
+![Nến thơm Khoi'Garden](https://khoigardennenthom.com/san-pham/nen-thom-natures-glow-khoigarden/)
+
 ## Cải Thiện Chất Lượng Không Khí Trong Nhà
 Chúng ta thường dành phần lớn thời gian trong nhà, nhưng không phải lúc nào không khí trong nhà cũng sạch sẽ và trong lành. Việc thắp nến thơm Khoi'Garden có thể giúp cải thiện đáng kể chất lượng không khí trong nhà.
 
